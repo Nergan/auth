@@ -1,4 +1,8 @@
-Sessionless authentication using asymmetric encryption
+# auth
+
+**[English](README.md)** · **[Русский](README.ru.md)**
+
+Sessionless authentication using asymmetric encryption.
 
 ```console
 tests/test_auth.py::test_register_success PASSED                                   [ 20%]
