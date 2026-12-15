@@ -1,4 +1,4 @@
-<!-- Копия. Источник: agent-rules/profiles/nergan/tree/auth/AGENTS.md. Правь источник, затем запусти `ws sync`. -->
+<!-- Копия. Источник: agent-profile/tree/auth/AGENTS.md. Правь источник, затем запусти `ws sync`. -->
 # auth — инструкции для AI-агентов
 
 Сессия без пароля: запрос подписывается ключом, сервер проверяет подпись и анти-replay. Каноническая строка собирается в `app/domain/crypto_core.py`. Тесты — `pytest tests/test_auth.py`.
@@ -7,7 +7,7 @@
 
 ## Опыт
 
-Новые уроки — `agent-rules/profiles/nergan/lessons/inbox/`; постоянные AGENTS свободно не переписывай.
+Новые уроки — `agent-profile/lessons/inbox/`; постоянные AGENTS свободно не переписывай.
 
 ## Скиллы
 
@@ -22,6 +22,6 @@
 
 ## Craft Anything
 
-См. `agent-rules/profiles/nergan/skills/craft-anything/SKILL.md`.
+См. `agent-profile/skills/craft-anything/SKILL.md`.
 
 Каноническая строка подписи живёт в `app/domain/crypto_core.py` и в `tests/test_auth.py`. Чужую схему входа не вскрывать и этой строкой не подменять. Deep выключен. Менять host, path, query и content-type только вместе с тестами и `client_example.py`.
